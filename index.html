@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SHADOWIEX v17.1 — Professional PC Toolkit Portable</title>
+<title>SHADOWIEX v17.2 — Professional PC Toolkit Portable</title>
 <meta name="description" content="Descarga SHADOWIEX: diagnóstico, reparación, instalación, activación y optimización. Ahora portable: un solo .exe que funciona sin instalarse, desde tu USB. Gratis y en español.">
 <link rel="icon" href="https://raw.githubusercontent.com/WalterShadow2001/shadowiex/main/SHADOWIEX_LOGO.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -379,7 +379,7 @@ footer{
   <div class="orb orb-1"></div>
   <div class="orb orb-2"></div>
   <div class="container hero-inner">
-    <div class="badge"><span class="dot"></span> v17.1 &nbsp;·&nbsp; NUEVO: EXE GUI, SIN CONSOLA</div>
+    <div class="badge"><span class="dot"></span> v17.2 &nbsp;·&nbsp; EXE GUI: SIN CONSOLA NI ERRORES</div>
     <h1>SHADOWIEX</h1>
     <p class="tagline">
       El <strong>toolkit todo-en-uno</strong> para tu PC: diagnostico, reparacion, instalacion y activacion.
@@ -403,7 +403,7 @@ footer{
     </div>
     <div class="stats-row">
       <div class="stat"><div class="num acc" id="statDownloads">—</div><div class="lbl">Descargas</div></div>
-      <div class="stat"><div class="num">v17.1</div><div class="lbl">Version</div></div>
+      <div class="stat"><div class="num">v17.2</div><div class="lbl">Version</div></div>
       <div class="stat"><div class="num">8</div><div class="lbl">Modulos</div></div>
       <div class="stat"><div class="num">100%</div><div class="lbl">Gratis</div></div>
     </div>
@@ -486,7 +486,7 @@ footer{
     <div class="wtg-card reveal">
       <div class="wtg-flex">
         <div>
-          <div class="wtg-badge">Novedad v17.1: EXE GUI</div>
+          <div class="wtg-badge">Novedad v17.2: apertura sin errores</div>
           <h3>Un solo .exe, <span>en tu bolsillo</span></h3>
           <p class="lead">
             SHADOWIEX ahora existe como <strong>ejecutable portable</strong>: un unico archivo
@@ -650,7 +650,7 @@ footer{
     <div class="wtg-card reveal" style="text-align:center">
       <div style="position:relative;z-index:2">
         <h3 style="margin-bottom:12px">Listo para tu <span>SHADOWIEX</span></h3>
-        <p class="lead" style="margin-bottom:28px">Descarga gratuita · v17.1 · Windows 10 y 11 · En espanol</p>
+        <p class="lead" style="margin-bottom:28px">Descarga gratuita · v17.2 · Windows 10 y 11 · En espanol</p>
         <button class="btn btn-primary btn-xl" id="btnDownload3">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           Descargar SHADOWIEX.exe
@@ -666,7 +666,7 @@ footer{
     <div class="foot-flex">
       <div class="foot-brand">
         <img src="https://raw.githubusercontent.com/WalterShadow2001/shadowiex/main/SHADOWIEX_LOGO.png" alt="SHADOWIEX">
-        <span>SHADOWIEX <span style="color:var(--dim);font-weight:600">v17.1</span></span>
+        <span>SHADOWIEX <span style="color:var(--dim);font-weight:600">v17.2</span></span>
       </div>
       <div class="foot-links">
         <a href="https://github.com/WalterShadow2001/shadowiex" target="_blank" rel="noopener">Repositorio</a>
@@ -749,7 +749,7 @@ footer{
       fetch('/api/download', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ version: 'v17.1', source: 'web', file: isPs1 ? 'ps1' : 'exe' })
+        body: JSON.stringify({ version: 'v17.2', source: 'web', file: isPs1 ? 'ps1' : 'exe' })
       }).then(function(r){ return r.json(); }).then(function(d){
         if (d && typeof d.downloads === 'number') {
           var el = document.getElementById('statDownloads');
