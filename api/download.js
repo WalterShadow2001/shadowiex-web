@@ -22,13 +22,14 @@ module.exports = async (req, res) => {
   try {
     const client = getClient();
     const version = (req.body && req.body.version) || null;
-    const source = (req.body && req.body.source) || 'web';
+    const file = (req.body && req.body.file === 'exe') ? 'exe' : 'ps1';
+    const source = ((req.body && req.body.source) || 'web') + '-' + file;
     await client.execute({
       sql: "INSERT INTO events (kind, version, source) VALUES ('download', ?, ?)",
       args: [version, source],
     });
     const rs = await client.execute("SELECT COUNT(*) AS n FROM events WHERE kind = 'download'");
-    res.status(200).json({ ok: true, downloads: Number(rs.rows[0].n) });
+    res.status(200).json({ ok: true, downloads: Number(rs.rows[0].n), file: file });
   } catch (e) {
     res.status(200).json({ ok: false, downloads: 0 });
   }

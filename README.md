@@ -1,6 +1,6 @@
 # SHADOWIEX Web
 
-Pagina oficial de descargas de **SHADOWIEX v16.0** - Professional PC Toolkit + Windows To Go.
+Pagina oficial de descargas de **SHADOWIEX v17.0** - Professional PC Toolkit Portable.
 
 - **URL:** https://shadowiex.vercel.app
 - **App:** https://github.com/WalterShadow2001/shadowiex
@@ -16,7 +16,8 @@ Pagina oficial de descargas de **SHADOWIEX v16.0** - Professional PC Toolkit + W
 | Ruta | Metodo | Descripcion |
 |---|---|---|
 | `/api/stats` | GET | Numero de descargas y ultima version |
-| `/api/download` | POST | Registra una descarga y devuelve el total |
+| `/api/download` | POST | Registra una descarga (exe o ps1) y devuelve el total |
+| `/api/exe` | GET | Redirige al asset del ultimo release (SHADOWIEX.exe portable) |
 | `/api/ps1` | GET | Redirige al asset del ultimo release (Shadowiex.ps1) |
 
 ## Variables de entorno (Vercel)
